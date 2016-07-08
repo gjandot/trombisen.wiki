@@ -1,7 +1,7 @@
 TrombiSen
 =========
 
-An android application : interactive facebook of french senators.
+An android application : interactive list of french senators.
 
 Data extracted from http://www.nossenateurs.fr/ (see http://cpc.regardscitoyens.org/trac/wiki/API)
 
